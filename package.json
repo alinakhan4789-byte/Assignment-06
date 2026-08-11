@@ -2,9 +2,9 @@
   "name": "assignment-06",
   "version": "1.0.0",
   "description": "Cafe Corner Node.js web server",
-  "main": "server.js",
+  "main": "server.mjs",
   "scripts": {
-    "start": "node server.js"
+    "start": "node server.mjs"
   },
   "keywords": [],
   "author": "",
