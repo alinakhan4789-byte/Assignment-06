@@ -46,6 +46,9 @@ Each fs.readFile() operation checks its error parameter. If the requested file c
 File-reading errors are handled inside the fs.readFile() callbacks. This prevents the server from attempting to send invalid or undefined file data when a file cannot be read.
 it
 
+# Message 
+I am submitted this assignment 2 times and It got rejected just my saying that its look a.i generated I didn't copy  it from ai I have a proper understanding what I did . In feedback its mention its not looklike begginer level So I just want to tell that I have been learning express and I learned node . if its about css and html advanced level the bella vista website  created previous in this course curriculum so I just used it And the backend functionality done by me. I have not any instructor with me to guide so I used A.I as a guider ,intructor not for copy pasting .
+
 
 
 
