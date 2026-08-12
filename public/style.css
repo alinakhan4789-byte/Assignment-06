@@ -1,10 +1,10 @@
 *{
     margin: 0;
     padding: 0;
-    box-sizing: border-box; /*makes sure that width and height includes the padding and margin*/
+    box-sizing: border-box; 
 }
 body{
-   font-family: Arial,sens-serif;
+   font-family: Arial, sans-serif;
    line-height: 1.6;
    color: #333;
 }
@@ -15,7 +15,7 @@ body{
 }
 .header {
     background-color: #2c3e50;
-    padding: 1rem 0; /*1 rem= 16px*/
+    padding: 1rem 0;
     width: 100%;
     height: 15vh;
     color: white;
@@ -36,7 +36,7 @@ body{
     margin-bottom: 0.2rem;
 }
 
-.logo tagline{
+.logo .tagline{
     font-size: 0.9rem;
     opacity: 0.8;
 }
@@ -77,8 +77,8 @@ body{
     margin-bottom: 2rem;
     max-width: 600px;
 }
-.hero-content { /*Applying Animations*/ 
-    animation: fadeInUP 1s ease-out ;
+.hero-content { 
+    animation: fadeInUp 1s ease-out ;
 }
 .btn {
     padding: 1rem 2rem;
@@ -86,7 +86,7 @@ body{
     border-radius: 5px;
     font-weight: bold;
     transition: all 0.3s ease;
-    display: inline block;
+    display: inline-block;
     margin-left: 15px;
 }
 .btn-primary{
@@ -237,7 +237,7 @@ body{
     border: 2px solid #ddd;
     border-radius: 5px;
     font-size: 1rem;
-    transition: border-color 0.3 ease;
+    transition: border-color 0.3s ease;
 }
 .form-group input:focus, 
 .form-group select:focus, 
@@ -247,29 +247,29 @@ body{
 
 }
 :root {
-    --primary-color: #e74c3c; /* like variable store some value these are css custom property*/
-    --secndary-color: #2c3e50;
+    --primary-color: #e74c3c; 
+    --secondary-color: #2c3e50;
     --accent-color: #3498db;
-    --light-ng: #f8f9fa;
+    --light: #f8f9fa;
     --dark-text: #333;
     --light-text: #666;
     --border-radius: 8px;
     --shadow: 0 4px 15px rgba(0,0,0,0.1);
-    --trasition: all 0.3 ease;
+    --transition: all 0.3s ease;
 }   
 .btn-primary {
     background-color: var(--primary-color, #ff0000);
     color: white;
-    transition: var(--trasition);
+    transition: var(--transition);
 }
 .section-title {
-    color: var(--secndary-color);
+    color: var(--secondary-color);
 }
 .menu-item {
     border-radius: var(--border-radius);
     box-shadow: var(--shadow);
 }
-@media (max-width  :768px ){ /* that is for tablets or small laptop Screen size*/
+@media (max-width: 768px ){
     .hero-content h2 {
         font-size: 2.5rem;
     }
@@ -287,7 +287,7 @@ body{
     }
     .navbar {
         flex-direction: column;
-        grid-area: 1rem;
+        gap: 1rem;
     } 
     .nav-links{
         gap: 1rem;
@@ -305,7 +305,7 @@ body{
         gap: 0.5rem;
     }
 }
-@keyframes fadeInUP {  /*Animations are created by keyframes query*/ 
+@keyframes fadeInUp {  
     from {
         opacity: 0;
         transform: translateY(30px);
@@ -318,7 +318,7 @@ body{
 @keyframes slideInLeft {
     from {
         opacity: 0;
-        transform: translateX(-50px); /*Start the element from 50px left and bring to 0*/
+        transform: translateX(-50px); 
     }
     to {
         opacity: 1;
@@ -327,7 +327,7 @@ body{
 }
 
 .menu-item {
-    animation: fadeInUP 0.6 ease;
+    animation: fadeInUp 0.6s ease;
     animation-fill-mode: both;
 }
 .menu-item:nth-child(1) {animation-delay: 0.1s;}
@@ -335,27 +335,24 @@ body{
 .menu-item:nth-child(3) {animation-delay: 0.3s;}
 
 .about-image {
-    animation: fadeInUp 0.8s ease-out 0.3 both;
+    animation: fadeInUp 0.8s ease-out 0.3s both;
 }
 .section-title {
-    
-
-    transition:  all 0.6s ease;
+    transition: all 0.6s ease;
 }
-
 .section-title.animate {
     opacity: 1;
     transform: translateY(0);
 }
 .footer {
-    background-color: var(--secndary-color);
+    background-color: var(--secondary-color);
     color: white;
     padding: 3rem 0 1rem;
     margin-top: 5rem;
 }
 .footer-content {
     display: grid;
-    grid-template-columns: repeat(auto-fit,minmax(250px,1fr)); /*Smart section that automatically arrange them */
+    grid-template-columns: repeat(auto-fit,minmax(250px,1fr)); 
     gap: 2rem;
     margin-bottom: 2rem;
 }
@@ -373,7 +370,7 @@ body{
 .footer-section a {
      color: #bdc3c7;
      text-decoration: none;
-     transition: var(--trasition);
+     transition: var(--transition);
 }
 .footer-section a:hover {
     color: var(--primary-color);
@@ -387,7 +384,7 @@ body{
     padding: 0.5rem 1rem;
     background-color: rgba(255, 255, 255, 0.1);
     border-radius: 5px;
-    transition: var(--trasition);
+    transition: var(--transition);
 }
 .social-link:hover {
     background-color: var(--primary-color);

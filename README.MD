@@ -31,6 +31,20 @@ I learned how to:
 - public/style.css - this file contains the styling for the website
 - routes/ - this folder contains all the HTML pages
 
+## How the Server Works
+
+The server is created using Node.js's built-in http module. Incoming requests are handled by checking the request URL and HTTP method.
+
+The fs.readFile()  reads and returns the HTML file according to the routes defined. The CSS route returns the stylesheet with the appropriate Content type.
+
+file path are created using .join()  function inside the  path module.
+
+Each fs.readFile() operation checks its error parameter. If the requested file cannot be read, the server responds with HTTP status code 500 and an error message. Successful file requests return HTTP status code 200.
+
+## Error Handling
+
+File-reading errors are handled inside the fs.readFile() callbacks. This prevents the server from attempting to send invalid or undefined file data when a file cannot be read.
+
 ## How to run this project
 
 1. Open your terminal

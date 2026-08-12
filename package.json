@@ -1,7 +1,7 @@
 {
   "name": "assignment-06",
   "version": "1.0.0",
-  "description": "Cafe Corner Node.js web server",
+  "description": " Node.js web server",
   "main": "server.mjs",
   "scripts": {
     "start": "node server.mjs"
