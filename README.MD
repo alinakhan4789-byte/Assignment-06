@@ -44,18 +44,7 @@ Each fs.readFile() operation checks its error parameter. If the requested file c
 ## Error Handling
 
 File-reading errors are handled inside the fs.readFile() callbacks. This prevents the server from attempting to send invalid or undefined file data when a file cannot be read.
-
-## How to run this project
-
-1. Open your terminal
-2. Go to the project folder
-3. Run this command:
-
-node server.mjs
-
-4. Open your browser and visit:
-
-http://127.0.0.1:3000
+it
 
 
 
